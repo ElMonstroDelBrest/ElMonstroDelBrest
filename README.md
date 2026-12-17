@@ -1,3 +1,12 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/key-recovery-dark.svg" />
+  <img src="assets/key-recovery-light.svg" width="100%" alt="Sixteen cells, one per byte of an AES-128 round key. Each shows the best guess of a side-channel attack and settles on the right value as the number of traces grows to 20,000." />
+</picture>
+
+A replay of my [side-channel attack](https://github.com/ElMonstroDelBrest/Secu_Comp)
+on an AES-128 running on an FPGA. Every frame is computed from the real
+traces: nothing is simulated.
+
 I'm a third-year engineering student at ENSTA Bretagne, in the digital
 systems design track (CSN, Conception de systèmes numériques).
 
@@ -22,9 +31,9 @@ hardware, and self-supervised learning on time series.
 
 - [Secu_Comp](https://github.com/ElMonstroDelBrest/Secu_Comp) is a
   correlation power analysis on electromagnetic traces of an AES-128
-  running on an FPGA. It recovers all 16 key bytes, and 8,000 of the
-  20,000 captured traces are enough. MATLAB, coursework for the hardware
-  security class.
+  running on an FPGA. All 16 key bytes come out right for the first time
+  at about 8,000 of the 20,000 captured traces, and stay right from about
+  10,700 on. MATLAB, coursework for the hardware security class.
 
 - [Quantnuis](https://github.com/ElMonstroDelBrest/Quantnuis-Web-Site)
   finds noisy vehicles in audio recordings in two steps: is there a
